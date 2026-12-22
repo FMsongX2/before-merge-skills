@@ -1,0 +1,14 @@
+{
+  "name": "ink-sample",
+  "dependencies": {
+    "ink-grid": "^2.1.0"
+  },
+  "peerDependencies": {
+    "paper-host": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "paper-host": {
+      "optional": true
+    }
+  }
+}

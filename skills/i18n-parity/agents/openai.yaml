@@ -1,0 +1,4 @@
+interface:
+  display_name: "Locale parity"
+  short_description: "Catch missing translations and broken placeholders"
+  default_prompt: "Use $i18n-parity to compare en.json with es.json. Which messages can no longer use the same arguments?"

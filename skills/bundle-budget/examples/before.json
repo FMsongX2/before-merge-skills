@@ -1,0 +1,12 @@
+{
+  "assets": {
+    "app.js": 180000,
+    "theme.css": 24000
+  },
+  "budget": {
+    "total": 320000,
+    "assets": {
+      "app.js": 205000
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ink-sample",
+  "dependencies": {
+    "ink-grid": "^3.0.0",
+    "ink-cache": "^1.0.0"
+  },
+  "peerDependencies": {
+    "paper-host": "^4.0.0"
+  }
+}

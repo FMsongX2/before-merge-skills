@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bundle budget"
+  short_description: "Compare asset growth and enforce explicit byte budgets"
+  default_prompt: "Use $bundle-budget on both asset manifests. Which bundles grew, and did the build cross the approved byte budget?"

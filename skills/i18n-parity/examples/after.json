@@ -1,0 +1,7 @@
+{
+  "orders": {
+    "title": "Pedidos de {user}",
+    "range": "De {0} a {2}",
+    "total": null
+  }
+}

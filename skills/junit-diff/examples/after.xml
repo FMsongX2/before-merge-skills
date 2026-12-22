@@ -1,0 +1,5 @@
+<testsuite name="Cart">
+  <testcase name="add"><failure/></testcase>
+  <testcase name="refund"/>
+  <testcase name="tax"><flakyError/></testcase>
+</testsuite>

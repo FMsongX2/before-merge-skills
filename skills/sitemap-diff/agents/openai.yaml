@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sitemap changes"
+  short_description: "Spot dropped routes, host moves and trailing slash changes"
+  default_prompt: "Use $sitemap-diff to compare the published and candidate sitemap XML files. Flag paths that might need a redirect without fetching any URLs."

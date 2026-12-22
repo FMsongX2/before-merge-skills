@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Inspect 13 local checks for Claude Code and Codex. Compare real example inputs, findings, corrected cases and the installable source before choosing a skill.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Before Merge Skills</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="catalog.js"></script>
+</head>
+<body>
+  <a class="skip" href="#example">Skip to the example</a>
+  <header>
+    <div class="wrap mast">
+      <a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="">Before Merge <span>Skills</span></a>
+      <nav aria-label="Project"><a href="https://github.com/FMsongX2/before-merge-skills/blob/main/SECURITY.md">Safety notes</a><a href="https://github.com/FMsongX2/before-merge-skills">GitHub ↗</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <div>
+        <h1>Preview a skill before you install it.</h1>
+        <p>Compare the example files, read the findings, then see what changed in the fix.</p>
+      </div>
+      <p id="count" class="meta">Loading examples…</p>
+    </section>
+    <p id="error" role="alert" hidden></p>
+    <noscript>JavaScript is needed to switch examples. <a href="https://github.com/FMsongX2/before-merge-skills/tree/main/skills">Browse the files on GitHub</a>.</noscript>
+    <div class="layout" id="catalog" hidden>
+      <aside aria-label="Skill catalog">
+        <div class="wide-list">
+          <label class="sr" for="search">Find a skill</label>
+          <input type="search" id="search" placeholder="Find a skill" autocomplete="off">
+          <div id="list"></div>
+          <p id="none" hidden>No matching skills. <button type="button" class="text" id="clear">Clear search</button></p>
+          <span id="matches" class="sr" role="status"></span>
+        </div>
+        <div class="compact-list">
+          <label for="choose">Choose a skill</label>
+          <select id="choose"></select>
+        </div>
+      </aside>
+      <article id="example" tabindex="-1" aria-labelledby="title">
+        <div class="heading">
+          <div><h2 id="title"></h2><p id="summary"></p></div>
+          <a id="source">Read SKILL.md ↗</a>
+        </div>
+        <div class="sample-bar">
+          <div class="toggle" role="group" aria-label="Example version">
+            <button type="button" id="demo" aria-pressed="true">Proposed</button>
+            <button type="button" id="fixed" aria-pressed="false">Corrected</button>
+          </div>
+          <span id="kind"></span>
+        </div>
+        <div class="pair" id="pair">
+          <section id="basePanel"><h3 id="baseTitle">Reference</h3><pre tabindex="0" aria-labelledby="baseTitle" id="before"></pre></section>
+          <section><h3 id="candidateTitle">Candidate</h3><pre tabindex="0" aria-labelledby="candidateTitle" id="after"></pre></section>
+        </div>
+        <section class="report" id="report" aria-labelledby="verdict">
+          <div class="report-head"><h3 id="verdict" role="status"></h3><span id="exit"></span></div>
+          <ul id="findings"></ul>
+          <p id="pass" hidden></p>
+        </section>
+        <p class="note">Recorded output from the bundled Python checker, not a model response. This page does not run skills or accept uploads.</p>
+        <section class="install" aria-labelledby="install-title">
+          <div class="install-head">
+            <h3 id="install-title">Install this skill</h3>
+            <label for="agent" class="sr">Install for</label>
+            <select id="agent"><option value="both">Claude Code + Codex</option><option value="claude-code">Claude Code</option><option value="codex">Codex</option></select>
+          </div>
+          <div class="command"><code id="cmd"></code><button type="button" id="copy">Copy command</button></div>
+          <div class="safety"><p id="access"></p><span role="status" id="copied"></span></div>
+          <p class="note">The installer uses the network. The checker needs Python 3.11+ and no third-party packages.</p>
+          <details><summary>Inspect files and verify the download</summary><ul id="files"></ul><p><a id="zip">Download ZIP</a> · <a href="https://github.com/FMsongX2/before-merge-skills/blob/main/SECURITY.md">Verify provenance</a></p><p class="digest">ZIP SHA-256 <code id="digest"></code></p></details>
+        </section>
+        <section class="prompt"><h3>Try this prompt in Codex</h3><p id="prompt"></p></section>
+      </article>
+    </div>
+    <footer><a href="https://github.com/FMsongX2/before-merge-skills/releases">Releases</a><a href="https://github.com/FMsongX2/before-merge-skills/issues/new/choose">Report a mismatch</a><a href="https://github.com/FMsongX2/before-merge-skills/blob/main/LICENSE">MIT license</a></footer>
+  </main>
+</body>
+</html>

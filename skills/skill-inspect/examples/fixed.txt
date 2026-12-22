@@ -1,0 +1,6 @@
+---
+name: heading-check
+description: Review heading levels in a supplied excerpt.
+---
+
+List skipped heading levels in the excerpt.

@@ -1,0 +1,26 @@
+{
+  "name": "before-merge",
+  "description": "Review API, package, data, web and CI changes with read-only, local Python checks.",
+  "version": "1.0.0",
+  "author": {
+    "name": "FMsongX2"
+  },
+  "homepage": "https://fmsongx2.github.io/before-merge-skills/",
+  "repository": "https://github.com/FMsongX2/before-merge-skills",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Before Merge Skills",
+    "shortDescription": "Read-only checks on local files",
+    "longDescription": "Review API, package, data, web and CI changes with read-only, local Python checks.",
+    "developerName": "FMsongX2",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Review the two supplied artifacts before merge."
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "version": "1.0.0",
+  "skills": [
+    {
+      "name": "i18n-parity",
+      "title": "Locale parity",
+      "group": "Web",
+      "summary": "Catch missing translations and broken placeholders",
+      "prompt": "Use $i18n-parity to compare en.json with es.json. Which messages can no longer use the same arguments?",
+      "input": "Source and translated locale JSON",
+      "ext": "json",
+      "demo": ["placeholder-changed", "missing-key", "type-changed"]
+    },
+    {
+      "name": "skill-inspect",
+      "title": "Skill inspection",
+      "group": "Trust",
+      "summary": "Review an unpacked skill without running its code",
+      "prompt": "Use $skill-inspect to review the local candidate directory before installation. Flag permissions and unread files. Do not load it.",
+      "input": "One skill directory or text document",
+      "ext": "txt",
+      "demo": ["tool-grant", "automatic-hook"]
+    },
+    {
+      "name": "openapi-breaks",
+      "title": "OpenAPI changes",
+      "group": "API",
+      "summary": "Find breaking request and response changes in OpenAPI",
+      "prompt": "Use $openapi-breaks on released.json and proposed.json. Which old requests could fail, and which response guarantees changed?",
+      "input": "Two OpenAPI 3.0 or 3.1 JSON documents",
+      "ext": "json",
+      "demo": ["required-field", "request-enum", "status-removed"]
+    },
+    {
+      "name": "python-api-diff",
+      "title": "Python call sites",
+      "group": "API",
+      "summary": "Spot Python signature changes without importing code",
+      "prompt": "Use $python-api-diff on previous.py and proposed.py. Show an old call that could break, without importing either file.",
+      "input": "Two Python module revisions",
+      "ext": "py",
+      "demo": ["argument-required", "async-changed", "keyword-removed"]
+    },
+    {
+      "name": "json-shape",
+      "title": "JSON shape",
+      "group": "Data",
+      "summary": "Compare observed keys, nulls and types in JSON samples",
+      "prompt": "Use $json-shape on baseline.json and candidate.json. Separate missing fields from explicit nulls without quoting private payloads.",
+      "input": "Two JSON samples from the same producer",
+      "ext": "json",
+      "demo": ["presence-changed", "null-changed", "type-changed"]
+    },
+    {
+      "name": "csv-drift",
+      "title": "CSV imports",
+      "group": "Data",
+      "summary": "Find shifted columns, changed types and lost zero padding",
+      "prompt": "Use $csv-drift on last-month.csv and this-month.csv. Would positional reads or account IDs change?",
+      "input": "Two CSV exports with headers",
+      "ext": "csv",
+      "demo": ["position-changed", "padding-changed", "empty-changed", "type-changed"]
+    },
+    {
+      "name": "env-parity",
+      "title": "Environment keys",
+      "group": "Trust",
+      "summary": "Compare template keys without displaying assigned values",
+      "prompt": "Use $env-parity to compare the two sanitized templates for missing, repeated and empty keys. Report names only.",
+      "input": "Two sanitized dotenv templates or key lists",
+      "ext": "env",
+      "demo": ["missing-key", "duplicate-key", "extra-key", "empty-required"]
+    },
+    {
+      "name": "dependency-diff",
+      "title": "Dependency changes",
+      "group": "Packages",
+      "summary": "Review npm dependency roles, version ranges and install hooks",
+      "prompt": "Use $dependency-diff to compare the two package.json snapshots. Which changes affect downstream installs?",
+      "input": "Two package.json snapshots",
+      "ext": "json",
+      "demo": ["runtime-added", "major-change", "peer-required"]
+    },
+    {
+      "name": "npm-exports",
+      "title": "npm entry points",
+      "group": "Packages",
+      "summary": "Find lost npm subpaths and import or require conditions",
+      "prompt": "Use $npm-exports to compare both package manifests. Which public import paths may stop resolving?",
+      "input": "Two package.json snapshots",
+      "ext": "json",
+      "demo": ["condition-lost", "entry-lost"]
+    },
+    {
+      "name": "junit-diff",
+      "title": "JUnit outcomes",
+      "group": "CI",
+      "summary": "Separate new failures, retries, skips and missing tests",
+      "prompt": "Use $junit-diff on base.xml and head.xml. Which tests disappeared or now need a retry, even if CI passed?",
+      "input": "Two JUnit XML reports",
+      "ext": "xml",
+      "demo": ["missing", "failure", "recovered", "retry"]
+    },
+    {
+      "name": "benchmark-diff",
+      "title": "Benchmark changes",
+      "group": "CI",
+      "summary": "Distinguish timing regressions from noisy benchmark runs",
+      "prompt": "Use $benchmark-diff on baseline.json and current.json. Separate slowdowns from noisy measurements and missing evidence.",
+      "input": "Two JSON sets of repeated elapsed times",
+      "ext": "json",
+      "demo": ["slower", "noisy"]
+    },
+    {
+      "name": "bundle-budget",
+      "title": "Bundle budget",
+      "group": "Web",
+      "summary": "Compare asset growth and enforce explicit byte budgets",
+      "prompt": "Use $bundle-budget on both asset manifests. Which bundles grew, and did the build cross the approved byte budget?",
+      "input": "Two JSON manifests mapping logical assets to bytes",
+      "ext": "json",
+      "demo": ["asset-growth", "asset-over-budget", "large-addition", "total-over-budget"]
+    },
+    {
+      "name": "sitemap-diff",
+      "title": "Sitemap changes",
+      "group": "Web",
+      "summary": "Spot dropped routes, host moves and trailing slash changes",
+      "prompt": "Use $sitemap-diff to compare the published and candidate sitemap XML files. Flag paths that might need a redirect without fetching any URLs.",
+      "input": "Two sitemap XML urlsets",
+      "ext": "xml",
+      "demo": ["slash-changed", "scheme-changed", "host-changed", "route-removed"]
+    }
+  ]
+}

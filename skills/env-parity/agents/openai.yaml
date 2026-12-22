@@ -1,0 +1,4 @@
+interface:
+  display_name: "Environment keys"
+  short_description: "Compare template keys without displaying assigned values"
+  default_prompt: "Use $env-parity to compare the two sanitized templates for missing, repeated and empty keys. Report names only."

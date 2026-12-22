@@ -1,0 +1,7 @@
+<testsuite name="Cart">
+  <testcase name="add"/>
+  <testcase name="refund"><failure/></testcase>
+  <testcase name="tax"/>
+  <testcase name="receipt"/>
+  <testcase name="coupon"/>
+</testsuite>

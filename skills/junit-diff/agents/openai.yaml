@@ -1,0 +1,4 @@
+interface:
+  display_name: "JUnit outcomes"
+  short_description: "Separate new failures, retries, skips and missing tests"
+  default_prompt: "Use $junit-diff on base.xml and head.xml. Which tests disappeared or now need a retry, even if CI passed?"

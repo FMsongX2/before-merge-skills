@@ -1,0 +1,10 @@
+{
+  "batches": [
+    {
+      "items": [
+        { "sku": "M4", "units": 2, "bin": "B7" },
+        { "sku": "N1", "units": 6, "bin": "C3" }
+      ]
+    }
+  ]
+}

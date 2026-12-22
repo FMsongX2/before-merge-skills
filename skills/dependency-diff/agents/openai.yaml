@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dependency changes"
+  short_description: "Review npm dependency roles, version ranges and install hooks"
+  default_prompt: "Use $dependency-diff to compare the two package.json snapshots. Which changes affect downstream installs?"

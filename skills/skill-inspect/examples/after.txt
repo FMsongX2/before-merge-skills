@@ -1,0 +1,8 @@
+---
+name: heading-check
+description: Review heading levels in a supplied excerpt.
+allowed-tools: Read Write
+hooks: {}
+---
+
+List skipped heading levels in the excerpt.

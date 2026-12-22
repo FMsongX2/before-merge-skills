@@ -1,0 +1,11 @@
+{
+  "name": "before-merge",
+  "description": "Review API, package, data, web and CI changes with read-only, local Python checks.",
+  "version": "1.0.0",
+  "author": {
+    "name": "FMsongX2"
+  },
+  "homepage": "https://fmsongx2.github.io/before-merge-skills/",
+  "repository": "https://github.com/FMsongX2/before-merge-skills",
+  "license": "MIT"
+}

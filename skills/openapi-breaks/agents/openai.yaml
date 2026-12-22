@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenAPI changes"
+  short_description: "Find breaking request and response changes in OpenAPI"
+  default_prompt: "Use $openapi-breaks on released.json and proposed.json. Which old requests could fail, and which response guarantees changed?"

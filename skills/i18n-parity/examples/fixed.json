@@ -1,0 +1,8 @@
+{
+  "orders": {
+    "title": "Pedidos de {name}",
+    "range": "De {0} a {1}",
+    "retry": "Reintentar",
+    "total": "Total: {amount}"
+  }
+}

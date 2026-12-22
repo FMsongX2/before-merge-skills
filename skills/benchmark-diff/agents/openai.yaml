@@ -1,0 +1,4 @@
+interface:
+  display_name: "Benchmark changes"
+  short_description: "Distinguish timing regressions from noisy benchmark runs"
+  default_prompt: "Use $benchmark-diff on baseline.json and current.json. Separate slowdowns from noisy measurements and missing evidence."

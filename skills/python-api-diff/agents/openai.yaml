@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python call sites"
+  short_description: "Spot Python signature changes without importing code"
+  default_prompt: "Use $python-api-diff on previous.py and proposed.py. Show an old call that could break, without importing either file."

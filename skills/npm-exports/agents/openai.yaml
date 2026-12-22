@@ -1,0 +1,4 @@
+interface:
+  display_name: "npm entry points"
+  short_description: "Find lost npm subpaths and import or require conditions"
+  default_prompt: "Use $npm-exports to compare both package manifests. Which public import paths may stop resolving?"

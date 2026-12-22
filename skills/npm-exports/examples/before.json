@@ -1,0 +1,12 @@
+{
+  "name": "palette-sample",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./palette": "./dist/palette.js",
+    "./tools/hex": "./dist/tools/hex.js"
+  }
+}

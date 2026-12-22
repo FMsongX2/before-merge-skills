@@ -1,0 +1,15 @@
+{
+  "name": "before-merge-skills",
+  "description": "Review API, package, data, web and CI changes with read-only, local Python checks.",
+  "owner": {
+    "name": "FMsongX2"
+  },
+  "plugins": [
+    {
+      "name": "before-merge",
+      "description": "Review API, package, data, web and CI changes with read-only, local Python checks.",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}

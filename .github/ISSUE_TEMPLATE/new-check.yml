@@ -1,0 +1,23 @@
+name: Suggest a check
+description: Describe a real regression that two small artifacts could reveal.
+title: "[Check] "
+body:
+  - type: textarea
+    id: risk
+    attributes:
+      label: What broke for the user even though the build passed?
+    validations:
+      required: true
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: What two sanitized local files could show the difference?
+      description: Include the input format and a minimal example. No private files, credentials or remote downloads.
+    validations:
+      required: true
+  - type: textarea
+    id: negative
+    attributes:
+      label: Which similar change should not be flagged?
+    validations:
+      required: true

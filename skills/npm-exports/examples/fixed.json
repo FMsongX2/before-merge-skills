@@ -1,0 +1,12 @@
+{
+  "name": "palette-sample",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "import": "./lib/index.js",
+      "require": "./lib/index.cjs"
+    },
+    "./palette": "./lib/colors.js",
+    "./tools/*": "./lib/tools/*.js"
+  }
+}

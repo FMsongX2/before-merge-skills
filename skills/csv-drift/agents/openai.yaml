@@ -1,0 +1,4 @@
+interface:
+  display_name: "CSV imports"
+  short_description: "Find shifted columns, changed types and lost zero padding"
+  default_prompt: "Use $csv-drift on last-month.csv and this-month.csv. Would positional reads or account IDs change?"

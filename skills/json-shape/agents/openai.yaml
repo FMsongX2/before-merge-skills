@@ -1,0 +1,4 @@
+interface:
+  display_name: "JSON shape"
+  short_description: "Compare observed keys, nulls and types in JSON samples"
+  default_prompt: "Use $json-shape on baseline.json and candidate.json. Separate missing fields from explicit nulls without quoting private payloads."

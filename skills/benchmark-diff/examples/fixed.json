@@ -1,0 +1,10 @@
+{
+  "checkout": {
+    "unit": "ms",
+    "measurements": [101, 102, 103, 102, 102]
+  },
+  "search": {
+    "unit": "ms",
+    "measurements": [48, 49, 50, 49, 49]
+  }
+}

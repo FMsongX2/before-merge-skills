@@ -1,0 +1,33 @@
+name: Incorrect or missing finding
+description: Report a false positive, a missed change or a checker error with synthetic inputs.
+title: "[Finding] "
+body:
+  - type: markdown
+    attributes:
+      value: Do not paste credentials, private logs or real environment files. For security issues, use the private reporting link in SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Skill, release tag, Python version and runner OS
+      placeholder: "i18n-parity, v1.0.0, Python 3.12, macOS"
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Smallest synthetic inputs
+      description: Label the baseline and candidate. For skill-inspect, describe the directory layout rather than submitting suspicious code.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Command, observed result and exit code
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened? Which consumer would be affected?
+    validations:
+      required: true

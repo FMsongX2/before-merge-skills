@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill inspection"
+  short_description: "Review an unpacked skill without running its code"
+  default_prompt: "Use $skill-inspect to review the local candidate directory before installation. Flag permissions and unread files. Do not load it."

@@ -1,0 +1,22 @@
+{
+  "name": "before-merge-skills",
+  "interface": {
+    "displayName": "Before Merge Skills"
+  },
+  "plugins": [
+    {
+      "name": "before-merge",
+      "description": "Review API, package, data, web and CI changes with read-only, local Python checks.",
+      "version": "1.0.0",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
